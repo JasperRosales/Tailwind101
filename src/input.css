@@ -1,1 +1,20 @@
 @import "tailwindcss";
+
+
+
+.titlesu{
+    @apply text-center mt-6 font-medium text-amber-600 w-full underline decoration-solid decoration-1 underline-offset-4
+}          
+
+.cardsu{
+    @apply animate-pulse rounded-md text-center drop-shadow-md bg-amber-300 px-3.5 py-2.5 text-sm font-semibold text-black shadow-xs w-32 h-12 md:text-2xl md:w-50 md:h-14 md:py-2.5 lg:text-1xl lg:w-70 lg:h-14 
+}
+
+.card-content{
+    @apply animate-pulse rounded-md text-center drop-shadow-md bg-amber-300 px-3.5 py-2.5 text-sm font-semibold text-black shadow-xs md:text-2xl md:w-50 md:h-14 md:py-2.5 lg:text-1xl lg:w-70 lg:h-14 
+}
+
+.card-pic{
+    @apply rounded-md text-center drop-shadow-md bg-amber-300 px-3.5 py-2.5 text-sm font-semibold text-black shadow-xs w-80 h-60 md:w-55 md:h-45 lg:w-90 lg:h-65
+    
+}
